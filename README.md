@@ -14,7 +14,7 @@ Hands-on notebooks from my LangGraph learning. Each notebook builds one workflow
 | `upsc_workflow.ipynb` | LLM workflow with several evaluation steps combined into one result |
 | `7_review_reply.ipynb` | Review reply system: sentiment detection, issue diagnosis, and a drafted response |
 | `8_X_post_generator.ipynb`| Focused on iterative workflow with langgraph|
-|`9_basic_chatbhot.ipynb`| Building a basic chatbot with langgraph| 
+|`9_basic_chatbhot.ipynb`| Building a basic chatbot with langgraph with memory using MemorySaver()| 
 ## Concepts Practiced
 
 - State management with `TypedDict`
