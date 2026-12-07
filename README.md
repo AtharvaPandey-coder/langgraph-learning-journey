@@ -1,6 +1,6 @@
 # LangGraph Learning Journey
 
-Hands-on notebooks from my LangGraph learning. Each notebook builds one workflow with working code, going from simple Python graphs to LLM-powered workflows using Google Gemini.
+Hands-on notebooks from my LangGraph learning. Each notebook builds one workflow with working code, going from simple Python graphs to LLM-powered chatbots, tools, RAG, human-in-the-loop, and subgraphs using Google Gemini.
 
 ## Notebooks
 
