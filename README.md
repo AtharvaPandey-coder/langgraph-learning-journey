@@ -23,6 +23,7 @@ Hands-on notebooks from my LangGraph learning. Each notebook builds one workflow
 - Structured output from LLMs (Pydantic schemas)
 - Prompt chaining
 - LLM calls with Google Gemini (`ChatGoogleGenerativeAI`)
+- Tool calling
 
 ## Setup
 
