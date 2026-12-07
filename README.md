@@ -44,5 +44,4 @@ The `.env` file is not uploaded to this repo.
 
 ## Next Steps
 
-- Add tools and memory to my graphs
 - Build a full project (agent with routing) using LangGraph
