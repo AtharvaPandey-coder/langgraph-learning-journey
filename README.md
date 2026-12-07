@@ -25,6 +25,7 @@ Hands-on notebooks from my LangGraph learning. Each notebook builds one workflow
 - LLM calls with Google Gemini (`ChatGoogleGenerativeAI`)
 - Tool calling
 - Human-in-the-loop
+- Subgraphs
 
 ## Setup
 
