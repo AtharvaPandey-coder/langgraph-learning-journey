@@ -19,14 +19,15 @@ Hands-on notebooks from my LangGraph learning. Each notebook builds one workflow
 
 - State management with `TypedDict`
 - Nodes and edges
-- Sequential, parallel, and conditional workflows,iterative workflows
+- Sequential, parallel, and conditional workflows
 - Structured output from LLMs (Pydantic schemas)
 - Prompt chaining
-- LLM calls with Google Gemini (`ChatGoogleGenerativeAI`)
+- Chatbots with memory and persistence
 - Tool calling
+- RAG
 - Human-in-the-loop
 - Subgraphs
-
+- LLM calls with Google Gemini (`ChatGoogleGenerativeAI`)
 ## Setup
 
 ```bash
